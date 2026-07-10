@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-50: #f2fbf6;
+  --color-brand-100: #e2f7ea;
+  --color-brand-200: #c6eed5;
+  --color-brand-500: #108548; /* Exact brand green from Sipalay Ecopass reference */
+  --color-brand-600: #0b6c3a;
+  --color-brand-700: #09572e;
+  --color-brand-800: #074323;
+  --color-brand-900: #053019;
+}

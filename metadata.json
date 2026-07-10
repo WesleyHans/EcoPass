@@ -1,0 +1,6 @@
+{
+  "name": "ECOPASS",
+  "description": "A QR code-based environmental fee collection, verification, and tourist destination ranking system for Sipalay City.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
